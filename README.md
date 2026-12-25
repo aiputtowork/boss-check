@@ -1,3 +1,5 @@
+![Boss Check: Claude reads your message before your boss does. A free Claude skill by AI Put to Work](boss-check-banner.png)
+
 # Boss Check
 
 Claude reads your message as your boss, before your boss does.
