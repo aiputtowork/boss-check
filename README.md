@@ -1,4 +1,4 @@
-![Boss Check: Claude reads your message before your boss does. A free Claude skill by AI Put to Work](boss-check-banner.png)
+![Boss Check: Claude reads your message before your boss does. A free Claude skill by AI News Nerd](boss-check-banner.png)
 
 # Boss Check
 
@@ -96,4 +96,4 @@ It's only text. There's no code, so you can read all of it before you install it
 - [moments.md](boss-check/references/moments.md) covers raises, time off, bad news, saying no and a few more.
 - [examples.md](boss-check/references/examples.md) shows Claude how long an answer should be.
 
-Made by AI Put to Work, [@aiputtowork](https://www.instagram.com/aiputtowork/) on Instagram. Free to use, change and share under the [MIT license](LICENSE). We're not connected to Anthropic, the company that makes Claude.
+Made by AI News Nerd, [@ainewsnerd](https://www.instagram.com/ainewsnerd/) on Instagram. Free to use, change and share under the [MIT license](LICENSE). We're not connected to Anthropic, the company that makes Claude.
